@@ -1,0 +1,26 @@
+{
+  "name": "maintainer-safety-kit",
+  "version": "0.1.0",
+  "description": "A CLI toolkit for small OSS maintainers to audit project safety, documentation, CI, templates, release workflows, and destructive command risks.",
+  "private": true,
+  "bin": {
+    "maintainer-safety-kit": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"No tests yet. Add tests for audit rules.\" && exit 0",
+    "lint": "echo \"Linting is not configured yet.\" && exit 0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.6.2"
+  }
+}
