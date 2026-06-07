@@ -40,3 +40,9 @@ npm run start -- check
 ## Contributing
 
 Contributions are welcome. Open an issue or a pull request with a new audit rule or better guidance.
+
+This repository includes a `CONTRIBUTING.md` guide and GitHub issue/PR templates to help new contributors get started.
+
+- `CONTRIBUTING.md` explains how to contribute and how the project is structured.
+- `.github/ISSUE_TEMPLATE/bug_report.md` provides a bug report template.
+- `.github/PULL_REQUEST_TEMPLATE.md` provides a pull request checklist and summary.
